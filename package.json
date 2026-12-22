@@ -199,7 +199,7 @@
     "ndarray": "1.0.19",
     "ndarray-ops-upstream": "npm:ndarray-ops@1.2.2",
     "publint": "0.3.24",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "typescript-3-9": "npm:typescript@3.9.10"
   },
   "overrides": {
